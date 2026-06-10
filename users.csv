@@ -1,0 +1,21 @@
+Name,Email,Password,Skill,Want
+Aman,aman@gmail.com,123,Java,Design
+Riya,riya@gmail.com,123,Design,Java
+Vridhi Sharma,vridhi2018pine@gmail.com,vri22,Python,UI UX
+Arjun Mehta,arjun@example.com,pass123,Python,React
+Neha Kapoor,neha@example.com,pass123,React,Python
+Kunal Verma,kunal@example.com,pass123,Node.js,UI UX
+Sara Khan,sara@example.com,pass123,UI UX,Node.js
+Dev Malhotra,dev@example.com,pass123,Data Analysis,SQL
+Isha Nair,isha@example.com,pass123,SQL,Data Analysis
+Rohan Das,rohan@example.com,pass123,Spring Boot,AWS
+Maya Iyer,maya@example.com,pass123,AWS,Spring Boot
+Kabir Singh,kabir@example.com,pass123,Figma,JavaScript
+Ananya Rao,ananya@example.com,pass123,JavaScript,Figma
+Pranav Joshi,pranav@example.com,pass123,Machine Learning,Statistics
+Tara Sen,tara@example.com,pass123,Statistics,Machine Learning
+Sonia Sharma,sonia@gmail.com,son,Spring Boot,UI UX
+Manveen Kaur,manveen@gmai.com,man123,Java,C
+Keshvi,keshvi@gmail.com,kes123,Figma,JavaScript
+Sonia Sharma,sonia@gmail.com,d,AWS,SQL
+c,c@gmail.com,c,UI UX,Figma

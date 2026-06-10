@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Skill Match</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-noise"></div>
+  <div class="bg-glow bg-glow-a"></div>
+  <div class="bg-glow bg-glow-b"></div>
+
+  <div class="page">
+    <header class="hero">
+      <p class="kicker">College Skill Swap</p>
+      <h1>Teach what you know. Learn what you want.</h1>
+      <p class="tagline">Create an account, log in, update your skills, and find the best campus matches.</p>
+    </header>
+
+    <section class="shell">
+      <div class="card auth-card" id="authSection">
+        <div class="auth-head">
+          <p class="auth-label">Student Community</p>
+          <p class="auth-sub">Sign up or log in to discover peer skill exchanges.</p>
+        </div>
+
+        <div class="auth-grid">
+          <div class="panel">
+            <h2>Login</h2>
+            <form id="loginForm">
+              <input id="loginEmail" type="email" placeholder="Email" required>
+              <input id="loginPassword" type="password" placeholder="Password" required>
+              <button type="submit" class="btn btn-gold">Login</button>
+            </form>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="panel">
+            <h2>Sign Up</h2>
+            <form id="signupForm">
+              <input id="signupName" placeholder="Name" required>
+              <input id="signupEmail" type="email" placeholder="Email" required>
+              <input id="signupPassword" type="password" placeholder="Password" required>
+              <input id="signupSkill" placeholder="Skill you can teach" list="skill-suggestions" required>
+              <input id="signupWant" placeholder="Skill you want to learn" list="skill-suggestions" required>
+              <button type="submit" class="btn btn-gold">Create account</button>
+            </form>
+          </div>
+        </div>
+
+        <datalist id="skill-suggestions">
+          <option value="Java">
+          <option value="Design">
+          <option value="Python">
+          <option value="React">
+          <option value="Node.js">
+          <option value="UI UX">
+          <option value="SQL">
+          <option value="AWS">
+          <option value="Spring Boot">
+          <option value="JavaScript">
+          <option value="Figma">
+          <option value="Machine Learning">
+          <option value="Data Analysis">
+          <option value="Statistics">
+          <option value="C">
+        </datalist>
+      </div>
+
+      <div id="dashboard" class="card dashboard-card" style="display:none;">
+        <div class="top">
+          <div>
+            <h2 id="profile"></h2>
+            <p id="currentSkills" style="margin:0;color:var(--mist);"></p>
+          </div>
+          <button class="btn logout" onclick="logout()">Logout</button>
+        </div>
+
+        <button onclick="findMatches()" class="btn btn-gold find-btn">Find Matches</button>
+
+        <div class="update-section">
+          <h3>Update Your Skills</h3>
+          <input id="updateSkill" placeholder="Skill you can teach" list="skill-suggestions">
+          <input id="updateWant" placeholder="Skill you want to learn" list="skill-suggestions">
+          <button onclick="updateSkills()" class="btn btn-gold">Update Skills</button>
+        </div>
+
+        <div id="output" class="matches" aria-live="polite"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
